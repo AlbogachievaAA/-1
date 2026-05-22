@@ -14,3 +14,9 @@
 
 команды которые есть в боте это :
 start add stats history clear 
+
+
+
+analyzer.cpython-312.pyc
+db.cpython-312.pyc
+эти два файла из папки _pycache_
